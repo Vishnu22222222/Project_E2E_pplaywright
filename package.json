@@ -11,5 +11,10 @@
   "devDependencies": {
     "@playwright/test": "^1.66.1",
     "@types/node": "^26.6.12"
+  },
+  "dependencies": {
+    "@ghostery/adblocker-playwright": "^2.20.7",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
   }
 }

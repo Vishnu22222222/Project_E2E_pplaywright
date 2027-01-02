@@ -1,0 +1,24 @@
+
+[
+    {
+        "bussname": "Test Business One",
+        "username": "testuser1",
+        "email": "testuser1@example.com",
+        "password": "Test@123",
+        "groupname": "Blood bank"
+    },
+    {
+        "bussname": "Test Business Two",
+        "username": "testuser2",
+        "email": "testuser2@example.com",
+        "password": "Test@456",
+        "groupname": "Hospital"
+    },
+    {
+        "bussname": "Test Business Three",
+        "username": "testuser3",
+        "email": "testuser3@example.com",
+        "password": "Test@789",
+        "groupname": "Doctor"
+    }
+]

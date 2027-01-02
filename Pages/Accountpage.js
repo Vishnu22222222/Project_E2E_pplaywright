@@ -1,13 +1,20 @@
-exports.Homaepage=
-    class Homepage{
-    constuctor(page){
-        this.page=page;
-        this.acchead=page.locator('//a[@class="navbar-brand"]');
-        this.profilehead=page.locator('(//span[@class="user-info"])[1]');
+
+export class AccountPage {
+
+    constructor(page) {
+        this.page = page;
+
+        this.acchead = page.locator('//a[@class="navbar-brand"]');
+
+        this.profilehead = page.locator('(//span[@class="user-info"])[1]');
     }
-    async ACCText(){
-        return this.acchead.textContent();
+
+    async ACCText() {
+        return await this.acchead.textContent();
+    }
+
+    async profText() {
+        return await this.profilehead.textContent();
+    }
+
 }
-async profText(){
-    return this.profilehead.textContent();
-}}
